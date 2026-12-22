@@ -1,10 +1,3 @@
-# 📖 README — PaperBridge (جاهز للنسخ إلى GitHub)
-
-انسخ المحتوى التالي كاملاً والصقه في `README.md` على GitHub:
-
----
-
-```markdown
 <div align="center">
 
 <img src="public/icons/icon-512.png" alt="PaperBridge Logo" width="120" height="120" />
