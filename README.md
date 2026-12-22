@@ -1,6 +1,13 @@
 <div align="center">
 
-<img src="public/icons/icon-512.png" alt="PaperBridge Logo" width="120" height="120" />
+<img width="2560" height="1600" alt="914948" src="https://github.com/user-attachments/assets/e335999c-f07e-4d0b-a267-02d483358652" />
+<img width="2560" height="1600" alt="914949" src="https://github.com/user-attachments/assets/623c92a6-cc5c-48e1-9230-2d884bb467a0" />
+<img width="2560" height="1600" alt="914945" src="https://github.com/user-attachments/assets/57b0065a-f84b-48f4-ae41-909bd6ff57bb" />
+<img width="2560" height="1600" alt="914947" src="https://github.com/user-attachments/assets/df10bd15-10a3-4d18-835d-c4b5386a9261" />
+<img width="2560" height="1600" alt="914946" src="https://github.com/user-attachments/assets/22c65f57-31f5-4cc6-b665-606e5ceb37b5" />
+<img width="2560" height="1600" alt="914950" src="https://github.com/user-attachments/assets/9118c7b7-2abb-4cc3-a7d9-7f60da2bddaa" />
+<img width="2560" height="1600" alt="914951" src="https://github.com/user-attachments/assets/a0ad4dd6-c375-477a-93d6-7f67a64bdde9" />
+
 
 # 🌉 PaperBridge
 
