@@ -1,88 +1,363 @@
 <div align="center">
 
-<img width="2560" height="1600" alt="914948" src="https://github.com/user-attachments/assets/e335999c-f07e-4d0b-a267-02d483358652" />
-<img width="2560" height="1600" alt="914949" src="https://github.com/user-attachments/assets/623c92a6-cc5c-48e1-9230-2d884bb467a0" />
-<img width="2560" height="1600" alt="914945" src="https://github.com/user-attachments/assets/57b0065a-f84b-48f4-ae41-909bd6ff57bb" />
-<img width="2560" height="1600" alt="914947" src="https://github.com/user-attachments/assets/df10bd15-10a3-4d18-835d-c4b5386a9261" />
-<img width="2560" height="1600" alt="914946" src="https://github.com/user-attachments/assets/22c65f57-31f5-4cc6-b665-606e5ceb37b5" />
-<img width="2560" height="1600" alt="914950" src="https://github.com/user-attachments/assets/9118c7b7-2abb-4cc3-a7d9-7f60da2bddaa" />
-<img width="2560" height="1600" alt="914951" src="https://github.com/user-attachments/assets/a0ad4dd6-c375-477a-93d6-7f67a64bdde9" />
+<img src="https://github.com/user-attachments/assets/e335999c-f07e-4d0b-a267-02d483358652" alt="PaperBridge" width="100%" />
 
+<br/>
+<br/>
 
 # 🌉 PaperBridge
 
-### خرائطك الذهنية، بأسلوبك · Your mind maps, your way
+### خرائطك الذهنية، بأسلوبك
 
-**تطبيق خرائط ذهنية احترافي يعمل بدون إنترنت · A professional offline mind-mapping app**
+**تطبيق خرائط ذهنية احترافي يعمل بدون إنترنت**
 
-[![Made with React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=white)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
-[![License](https://img.shields.io/badge/License-MIT-green)](./LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Android-3DDC84?logo=android&logoColor=white)](#-android-apk)
-[![Languages](https://img.shields.io/badge/Languages-العربية%20%7C%20English-blue)](#-keyboard-shortcuts)
+*Your mind maps, your way — A professional offline mind-mapping app*
+
+<br/>
+
+[![Made with React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=white&style=for-the-badge)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white&style=for-the-badge)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white&style=for-the-badge)](https://vitejs.dev)
+
+[![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](./LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Android-3DDC84?logo=android&logoColor=white&style=for-the-badge)](#-android-apk)
+[![Offline](https://img.shields.io/badge/Offline-100%25-6366f1?style=for-the-badge)](#-privacy)
+[![Languages](https://img.shields.io/badge/العربية%20%7C%20English-blue?style=for-the-badge)](#-keyboard-shortcuts)
+
+<br/>
+
+**⚡ يعمل بدون إنترنت · 🔒 لا حسابات · 🚫 لا تتبع · 📱 قابل للتثبيت كـ APK**
 
 </div>
 
 ---
 
-## ✨ المزايا
+## ✨ ما يميز PaperBridge
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 🗺️
+**خريطة ذهنية قوية**
+<br/>
+سحب، إفلات، تكبير، تحريك، طي فروع، ترتيب تلقائي بثلاثة أنماط
+
+</td>
+<td width="33%" align="center">
+
+### ✍️
+**محرر نصوص غني**
+<br/>
+عريض، مائل، ألوان، قوائم، روابط، صور مضغوطة تلقائياً
+
+</td>
+<td width="33%" align="center">
+
+### 💾
+**حفظ محلي بالكامل**
+<br/>
+IndexedDB — بياناتك لا تفارق جهازك أبداً
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 📤
+**تصدير متعدد**
+<br/>
+PNG · PDF · JSON · Markdown
+
+</td>
+<td align="center">
+
+### 📥
+**استيراد مرن**
+<br/>
+JSON · Markdown · XMind
+
+</td>
+<td align="center">
+
+### 🎨
+**أيقونات احترافية**
+<br/>
+90+ أيقونة متجهية + 140+ رمز Emoji
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📸 لقطات من التطبيق
+
+<table>
+<tr>
+<td width="50%">
+<img src="https://github.com/user-attachments/assets/623c92a6-cc5c-48e1-9230-2d884bb467a0" alt="Mind Map View" />
+<p align="center"><sub>🗺️ <b>الخريطة الذهنية</b> — تخطيط شجري مع ألوان مميزة</sub></p>
+</td>
+<td width="50%">
+<img src="https://github.com/user-attachments/assets/57b0065a-f84b-48f4-ae41-909bd6ff57bb" alt="Rich Text Editor" />
+<p align="center"><sub>✍️ <b>المحرر الغني</b> — تنسيق كامل داخل العقد</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="https://github.com/user-attachments/assets/df10bd15-10a3-4d18-835d-c4b5386a9261" alt="Templates" />
+<p align="center"><sub>📋 <b>القوالب الجاهزة</b> — 11 قالب احترافي</sub></p>
+</td>
+<td width="50%">
+<img src="https://github.com/user-attachments/assets/22c65f57-31f5-4cc6-b665-606e5ceb37b5" alt="Icons Picker" />
+<p align="center"><sub>🎨 <b>منتقي الأيقونات</b> — 90+ أيقونة + Emoji</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="https://github.com/user-attachments/assets/9118c7b7-2abb-4cc3-a7d9-7f60da2bddaa" alt="Export" />
+<p align="center"><sub>📤 <b>التصدير</b> — PNG، PDF، JSON، Markdown</sub></p>
+</td>
+<td width="50%">
+<img src="https://github.com/user-attachments/assets/a0ad4dd6-c375-477a-93d6-7f67a64bdde9" alt="Dark Theme" />
+<p align="center"><sub>🌙 <b>الوضع الداكن</b> — 3 ثيمات: فاتح / داكن / تلقائي</sub></p>
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 البدء السريع
+
+<details open>
+<summary><b>⚡ تشغيل التطبيق في 3 خطوات</b></summary>
+
+<br/>
+
+```bash
+# 1. استنسخ المشروع
+git clone https://github.com/FatehRamya/paperbridge.git
+cd paperbridge
+
+# 2. ثبّت الحزم
+npm install
+
+# 3. شغّل التطبيق
+npm run dev
+```
+
+**ثم افتح:** [http://localhost:5173](http://localhost:5173)
+
+</details>
+
+<details>
+<summary><b>🏗️ بناء للإنتاج</b></summary>
+
+<br/>
+
+```bash
+# بناء الإنتاج (ينشئ dist/)
+npm run build
+
+# معاينة الإنتاج محلياً
+npm run preview
+```
+
+</details>
+
+<details>
+<summary><b>📦 المتطلبات</b></summary>
+
+<br/>
+
+- **Node.js** 20+
+- **npm** 10+
+- **متصفح حديث** (Chrome, Firefox, Safari, Edge)
+
+</details>
+
+---
+
+## 🎯 المزايا الكاملة
+
+<details open>
+<summary><b>🗺️ محرك الخريطة الذهنية</b></summary>
+
+<br/>
+
+| الميزة | الوصف |
+|--------|-------|
+| 🎯 **سحب وإفلات** | حرك العقد بحرية كاملة |
+| 🔍 **تكبير/تصغير** | Zoom + Pan + MiniMap |
+| 🎨 **6 أنواع عقد** | رئيسي، فكرة، مهمة، سؤال، ملاحظة، افتراضي |
+| 🌳 **طي الفروع** | إخفاء/إظهار الأطفال بضغطة |
+| 🎯 **ترتيب تلقائي** | شجري أفقي، عمودي، دائري |
+| ↩️ **تراجع/إعادة** | حتى 50 خطوة |
+
+</details>
+
+<details>
+<summary><b>✍️ محرر النصوص الغني</b></summary>
+
+<br/>
+
+- **تنسيق**: عريض، مائل، تحته خط، مشطوب
+- **قوائم**: نقطية ورقمية
+- **ألوان**: 6 ألوان نص + تمييز ملون
+- **روابط**: تشعبية بمظهر موحد
+- **صور**: من الجهاز، لصق، إفلات
+- **ضغط تلقائي**: 2MB → 150KB
+
+</details>
+
+<details>
+<summary><b>🗂️ إدارة الخرائط</b></summary>
+
+<br/>
+
+| الميزة | الوصف |
+|--------|-------|
+| ➕ **خرائط متعددة** | أنشئ ما تشاء — كل شيء محفوظ |
+| 🔄 **تبديل فوري** | انقر خريطة → تفتح مباشرة |
+| ✏️ **إعادة تسمية** | inline editing |
+| 📋 **تكرار** | انسخ خريطة كاملة |
+| 🗑️ **حذف آمن** | لا يمكن حذف الأخيرة |
+
+</details>
+
+<details>
+<summary><b>📋 القوالب الجاهزة</b></summary>
+
+<br/>
+
+**11 قالب مدمج:**
+
+- ✨ خريطة فارغة
+- 💡 عصف ذهني
+- 📋 خطة مشروع
+- 🎯 تحليل SWOT
+- 📚 خريطة درس
+- 🌳 شجرة قرار
+- 🎯 أهداف SMART
+- 📢 خطة تسويق
+- 🔍 تحليل 5 لماذا
+- 📅 مراجعة أسبوعية
+- 📖 ملخص كتاب
+
+**+ حفظ خرائطك كقوالب مخصصة**
+
+</details>
+
+<details>
+<summary><b>📤 التصدير والاستيراد</b></summary>
+
+<br/>
+
+| الصيغة | التصدير | الاستيراد |
+|--------|:-------:|:---------:|
+| **PNG** | ✅ | — |
+| **PDF** | ✅ | — |
+| **JSON** | ✅ | ✅ |
+| **Markdown** | ✅ | ✅ |
+| **XMind** | — | ✅ |
+
+</details>
+
+<details>
+<summary><b>🎨 الثيمات والألوان</b></summary>
+
+<br/>
+
+- ☀️ **فاتح** — ألوان نظيفة ومريحة
+- 🌙 **داكن** — تجربة ليلية مريحة
+- 💻 **تلقائي** — يتبع نظام التشغيل
+- 💾 **محفوظ** — يستمر بعد إعادة التحميل
+
+</details>
+
+<details>
+<summary><b>🌐 اللغات</b></summary>
+
+<br/>
+
+- 🇸🇦 **العربية** — RTL كامل
+- 🇬🇧 **English** — LTR كامل
+- 🔄 تبديل فوري
+- 💾 محفوظ
+
+</details>
+
+<details>
+<summary><b>🔍 البحث والعرض التقديمي</b></summary>
+
+<br/>
+
+| الميزة | الاختصار | الوصف |
+|--------|----------|-------|
+| 🔍 **بحث** | `Ctrl+F` | ابحث في الخريطة |
+| 🎯 **وضع التركيز** | `F` | ملء الشاشة |
+| 📊 **عرض تقديمي** | — | تنقل بين العقد |
+
+</details>
+
+---
+
+## ⌨️ اختصارات لوحة المفاتيح
+
+<table>
+<tr>
+<td>
+
+| الاختصار | الوظيفة |
+|----------|---------|
+| `Tab` | إضافة عقدة فرعية |
+| `Enter` | إضافة عقدة شقيقة |
+| `Delete` / `Backspace` | حذف العقدة |
+| `Ctrl + Z` | تراجع |
+| `Ctrl + Y` | إعادة |
+
+</td>
+<td>
+
+| الاختصار | الوظيفة |
+|----------|---------|
+| `Ctrl + F` | فتح البحث |
+| `F` | وضع التركيز |
+| `Esc` | إغلاق |
+| `Ctrl + Enter` | حفظ المحرر |
+| `→` / `←` | تنقل تقديمي |
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ التقنيات المستخدمة
 
 <table>
 <tr>
 <td width="50%">
 
-### 🗺️ محرك الخريطة
-- سحب وإفلات حر للعقد
-- تكبير/تصغير + تحريك اللوحة
-- MiniMap للتنقل السريع
-- 6 أنواع من العقد بألوان مميزة
-- طي/توسيع الفروع بضغطة
-- ترتيب تلقائي (أفقي، عمودي، دائري)
-
-### ✍️ محرر نص غني
-- **عريض** · *مائل* · <u>تحته خط</u> · ~~مشطوب~~
-- قوائم نقطية ورقمية
-- ألوان نص + تمييز
-- روابط تشعبية
-- إدراج صور (من الجهاز / لصق / إفلات)
-- ضغط تلقائي للصور
-
-### 🎨 أيقونات احترافية
-- **90+** أيقونة متجهية (Lucide)
-- **140+** رمز Emoji
-- منتقي أيقونات بتبويبين
+### 🎨 الواجهة
+- **React** 18.3 — إطار العمل
+- **TypeScript** 5.6 — الأمان النوعي
+- **Vite** 5.4 — البناء السريع
+- **@xyflow/react** 12.3 — محرك الخريطة
+- **TipTap** 2.7 — المحرر الغني
+- **Lucide** 0.451 — الأيقونات
 
 </td>
 <td width="50%">
 
-### 🗂️ خرائط متعددة
-- إنشاء / تبديل / إعادة تسمية
-- تكرار الخرائط
-- حفظ تلقائي مستمر
-
-### 📋 قوالب جاهزة
-- **11 قالب** مدمج (عصف ذهني، SWOT، SMART، 5 لماذا، ...)
-- حفظ خرائطك كقوالب مخصصة
-- تطبيق القوالب بضغطة
-
-### 💾 حفظ محلي بالكامل
-- **IndexedDB** عبر Dexie.js
-- حفظ تلقائي بعد كل تعديل
-- لا خوادم، لا حسابات، لا تتبع
-
-### 📤 تصدير / استيراد
-- **تصدير**: PNG · PDF · JSON · Markdown
-- **استيراد**: JSON · Markdown · XMind
-
-### 🔍 مزايا إضافية
-- بحث فوري (`Ctrl+F`)
-- وضع التركيز (`F`)
-- عرض تقديمي بالتنقل
-- تراجع/إعادة (50 خطوة)
-- ثيمات: فاتح / داكن / تلقائي
-- عربي (RTL) + English (LTR)
-- واجهة Mobile كاملة
+### 💾 البيانات
+- **Zustand** 5.0 — إدارة الحالة
+- **Dexie** 4.0 — IndexedDB
+- **i18next** 23 — الترجمة
+- **html-to-image** — تصدير PNG
+- **jsPDF** 2.5 — تصدير PDF
+- **JSZip** — قراءة XMind
 
 </td>
 </tr>
@@ -92,133 +367,45 @@
 
 ## 📱 Android APK
 
-التطبيق قابل للتثبيت على أندرويد كـ APK
-
-### ✅ المزايا في نسخة APK
-- يعمل **بالكامل بدون إنترنت**
-- بياناتك تبقى على جهازك فقط
-- واجهة mobile مُحسّنة (FAB + Bottom Sheet)
-- تصدير الملفات (PNG, PDF, JSON) مدعوم
-- خطوط عربية (Cairo) مضمّنة محلياً
-
-### 🏗️ بناء APK (3 طرق)
-
 <details>
-<summary><b>الطريقة 1 — WebToApp (الأسهل)</b></summary>
+<summary><b>🏗️ بناء APK — 3 طرق</b></summary>
+
+<br/>
+
+### الطريقة 1 — WebToApp (الأسهل)
 
 ```bash
 # 1. بناء الإنتاج
 npm run build
 
-# 2. نسخ dist إلى الجهاز
+# 2. انسخ dist إلى الجهاز
 cp -r dist "/sdcard/Download/PaperBridge-dist"
 ```
 
 **في WebToApp:**
 - Mode: `IMPORT_DIST`
-- المجلد: `/sdcard/Download/PaperBridge-dist`
 - App Name: `PaperBridge`
 - Package: `com.paperbridge.app`
 - Icon: `public/icons/icon-512.png`
-- ✅ فعّل: JS, DOM Storage, Database, File Download
+- ✅ فعّل: JS · DOM Storage · Database · File Download
 - ❌ أطفئ: Clear cache on exit
 
-</details>
-
-<details>
-<summary><b>الطريقة 2 — Capacitor + Android Studio</b></summary>
+### الطريقة 2 — Capacitor + Android Studio
 
 ```bash
-npm install
 npm run build
 npx cap add android
 npx cap sync android
 npx cap open android
 ```
 
-ثم: `Build → Build Bundle(s)/APK(s) → Build APK(s)`
-
-</details>
-
-<details>
-<summary><b>الطريقة 3 — Gradle Headless</b></summary>
+### الطريقة 3 — Gradle
 
 ```bash
-cd android
-./gradlew assembleDebug
-# النتيجة: android/app/build/outputs/apk/debug/app-debug.apk
+cd android && ./gradlew assembleDebug
 ```
 
 </details>
-
----
-
-## 🚀 البدء السريع
-
-### المتطلبات
-- Node.js **20+**
-- npm **10+**
-
-### التثبيت
-
-```bash
-git clone https://github.com/YOUR_USERNAME/paperbridge.git
-cd paperbridge
-npm install
-```
-
-### التطوير
-
-```bash
-npm run dev
-# → http://localhost:5173
-```
-
-### البناء
-
-```bash
-npm run build       # إلى dist/
-npm run preview     # معاينة dist/
-```
-
----
-
-## ⌨️ Keyboard Shortcuts
-
-| المفتاح | الوظيفة |
-|---------|---------|
-| `Tab` | إضافة عقدة فرعية |
-| `Enter` | إضافة عقدة شقيقة |
-| `Delete` / `Backspace` | حذف العقدة المحددة |
-| `Ctrl + Z` | تراجع |
-| `Ctrl + Y` / `Ctrl + Shift + Z` | إعادة |
-| `Ctrl + F` | فتح البحث |
-| `F` | وضع التركيز (ملء الشاشة) |
-| `Esc` | إغلاق المحرر / القوائم |
-| `Ctrl + Enter` | حفظ في المحرر |
-| `→` / `←` / `Space` | تنقل في العرض التقديمي |
-| `Ctrl + V` | لصق صورة داخل المحرر |
-
----
-
-## 🛠️ التقنيات المستخدمة
-
-| الطبقة | التقنية | الدور |
-|--------|---------|-------|
-| **Framework** | React 18.3 + TypeScript 5.6 | واجهة المستخدم |
-| **Bundler** | Vite 5.4 | بناء سريع + HMR |
-| **الخريطة** | [@xyflow/react](https://reactflow.dev) 12.3 | محرك العقد والحواف |
-| **المحرر** | [TipTap](https://tiptap.dev) 2.7 | محرر نصوص غني |
-| **الحالة** | [Zustand](https://zustand-demo.pmnd.rs) 5.0 | إدارة الحالة |
-| **التخزين** | [Dexie](https://dexie.org) 4.0 | IndexedDB wrapper |
-| **الترجمة** | [i18next](https://www.i18next.com) 23 + react-i18next | i18n + RTL |
-| **الأيقونات** | [Lucide](https://lucide.dev) 0.451 | أيقونات متجهية |
-| **تصدير الصور** | html-to-image | DOM → PNG |
-| **تصدير PDF** | jsPDF | PDF بدون سيرفر |
-| **استيراد XMind** | JSZip | فك ملفات ZIP |
-| **الترتيب** | Dagre | Layout algorithm |
-| **APK** | Capacitor 6.1 | أندرويد |
-| **الخطوط** | @fontsource | Cairo + Inter محلياً |
 
 ---
 
@@ -226,119 +413,46 @@ npm run preview     # معاينة dist/
 
 ```
 PaperBridge/
-├── public/
-│   ├── favicon.svg              ← أيقونة SVG رئيسية
-│   └── icons/                   ← PNG بأحجام مختلفة
-│
-├── scripts/
-│   └── generate-icons.mjs       ← توليد PNG من SVG
-│
-├── src/
-│   ├── app/                     ⚙️  إعدادات + Providers
-│   ├── locales/                 🌍  ar/ + en/ (4 ملفات لكل لغة)
-│   ├── styles/                  🎨  tokens + themes
-│   ├── shared/                  🧩  مشترك بين الميزات
-│   └── features/                🎯  الميزات (Feature-first)
-│       ├── mindmap/             ←   الخريطة (قلب التطبيق)
-│       ├── editor/              ←   محرر TipTap
-│       ├── templates/           ←   11 قالب + مخصصة
-│       ├── export-import/       ←   4 تصدير + 3 استيراد
-│       ├── storage/             ←   IndexedDB (Dexie)
-│       ├── maps/                ←   إدارة الخرائط المتعددة
-│       ├── search/              ←   البحث
-│       └── presentation/        ←   وضع العرض التقديمي
-│
-├── index.html
-├── package.json
-├── vite.config.ts
-├── tsconfig.json
-├── capacitor.config.ts
-├── README.md
-└── DEVELOPER_GUIDE.md           ← 📚 دليل المطورين الشامل
+├── 📂 public/              ← الأصول الثابتة
+├── 📂 scripts/             ← سكربتات البناء
+├── 📂 src/
+│   ├── ⚙️  app/             ← الإعدادات
+│   ├── 🌍 locales/         ← الترجمة (ar + en)
+│   ├── 🎨 styles/          ← الثيمات
+│   ├── 🧩 shared/          ← المشترك
+│   └── 🎯 features/        ← الميزات
+│       ├── mindmap/        ← الخريطة
+│       ├── editor/         ← المحرر
+│       ├── templates/      ← القوالب
+│       ├── export-import/  ← التصدير
+│       ├── storage/        ← التخزين
+│       ├── maps/           ← إدارة الخرائط
+│       ├── search/         ← البحث
+│       └── presentation/   ← العرض
+├── 📄 index.html
+├── 📄 package.json
+├── 📄 vite.config.ts
+└── 📄 README.md
 ```
 
-📖 **للتفاصيل الكاملة** — انظر [`DEVELOPER_GUIDE.md`](./DEVELOPER_GUIDE.md)
-
----
-
-## 🎯 المعمارية — Feature-first
-
-بدل تنظيم الملفات حسب النوع، نُنظّمها **حسب الميزة**:
-
-```
-❌ تقليدي:                    ✅ PaperBridge:
-src/                          src/features/
-├── components/               ├── mindmap/
-├── hooks/                    │   ├── components/
-└── utils/                    │   ├── hooks/
-                              │   ├── store/
-                              │   └── utils/
-                              ├── editor/...
-                              ├── templates/...
-                              └── ...
-```
-
-**الفائدة:** تجد كل ما يخص "الخريطة" في مجلد واحد — لا تشتت.
-
----
-
-## 🏗️ التطوير
-
-### إضافة قالب جديد
-
-```typescript
-// src/features/templates/templates.ts
-{
-  id: 'my-template',
-  icon: '🎨',
-  color: '#ec4899',
-  build: () => ({
-    nodes: [node('root', 'موضوعي', 0, 0, 'root')],
-    edges: [],
-  }),
-}
-```
-
-### إضافة نوع عقدة
-
-```typescript
-// 1. src/features/mindmap/store/types.ts
-export type NodeStyle = '...' | 'milestone';
-milestone: { bg: '#8b5cf6', border: '#7c3aed', text: '#fff' },
-
-// 2. ToolbarContent.tsx — أضف للـSTYLE_KEYS
-// 3. locales/ar/mindmap.json + en/mindmap.json — أضف الترجمة
-```
-
-### إضافة لغة
-
-```bash
-cp -r src/locales/en src/locales/fr
-# ترجم الملفات الأربعة
-# عدّل src/locales/index.ts → supportedLngs
-```
-
-📖 **التفاصيل الكاملة** — [DEVELOPER_GUIDE.md](./DEVELOPER_GUIDE.md)
+📖 **للتفاصيل الكاملة** → [`DEVELOPER_GUIDE.md`](./DEVELOPER_GUIDE.md)
 
 ---
 
 ## 🔐 الخصوصية
 
-**PaperBridge يَحترم خصوصيتك بشكل مطلق:**
+<div align="center">
 
-- ✅ **لا حسابات** — لا تسجيل دخول
-- ✅ **لا سيرفرات** — كل شيء يعمل محلياً
-- ✅ **لا تتبع** — لا Google Analytics، لا شيء
-- ✅ **لا سحابة** — بياناتك في جهازك فقط
-- ✅ **يعمل offline** — بعد التثبيت، لا يحتاج إنترنت
+| ✅ ما نفعله | ❌ ما لا نفعله |
+|:-----------:|:--------------:|
+| 🏠 نحفظ بياناتك محلياً | ☁️ لا نرسل شيئاً للسحابة |
+| 🔒 خصوصيتك أولاً | 🕵️ لا تتبع |
+| 📴 يعمل بدون إنترنت | 🔑 لا حسابات |
+| 🆓 مجاني للأبد | 💰 لا اشتراكات |
 
-**أين تُحفظ بياناتك؟**
-- **IndexedDB** (خرائط + قوالب)
-- **localStorage** (ثيم + لغة)
+</div>
 
-**ماذا لو حذفت التطبيق؟**
-- كل شيء يُمسح (سلوك متوقع)
-- **احفظ نسخة** عبر: تصدير → JSON
+**"خرائطك، بياناتك، جهازك — لا شيء يغادرك"**
 
 ---
 
@@ -346,90 +460,67 @@ cp -r src/locales/en src/locales/fr
 
 نرحّب بالمساهمات! 🎉
 
-### الإبلاغ عن خطأ
+<details>
+<summary><b>📝 كيف تساهم؟</b></summary>
 
-افتح [issue](../../issues/new) يحتوي على:
-1. وصف المشكلة
-2. خطوات إعادة الإنتاج
-3. ما توقّعته vs ما حدث
-4. لقطة شاشة (إن أمكن)
-5. المتصفح + نظام التشغيل
+<br/>
 
-### إرسال تحسين
+1. **Fork** المشروع
+2. أنشئ branch: `git checkout -b feature/amazing-feature`
+3. **طوّر** ميزتك
+4. **اختبر**: `npm run build`
+5. **Commit**: `git commit -m 'feat: add amazing feature'`
+6. **Push**: `git push origin feature/amazing-feature`
+7. **افتح Pull Request**
 
-```bash
-# 1. Fork + clone
-git clone https://github.com/YOUR_USERNAME/paperbridge.git
+</details>
 
-# 2. أنشئ branch
-git checkout -b feature/my-feature
+<details>
+<summary><b>🐛 الإبلاغ عن خطأ؟</b></summary>
 
-# 3. طوّر
-npm run dev
+<br/>
 
-# 4. اختبر
-npm run build
+افتح [Issue](../../issues/new) مع:
+- 📝 وصف المشكلة
+- 🔄 خطوات إعادة الإنتاج
+- 🖼️ لقطة شاشة (إن أمكن)
+- 🖥️ المتصفح + نظام التشغيل
 
-# 5. افتح Pull Request
-```
-
-### قواعد الكود
-
-| القاعدة | الوصف |
-|---------|-------|
-| **TypeScript strict** | لا `any` إلا للضرورة |
-| **Feature-first** | الميزات في `features/` |
-| **CSS Variables** | لا ألوان مباشرة |
-| **i18n** | كل نص في `locales/` |
-| **RTL-safe** | `inline-start` بدل `left` |
-| **No breaking changes** | لـIndexedDB schema — استخدم migration |
+</details>
 
 ---
 
 ## 🗺️ خارطة الطريق
 
-### ✅ v2.0 (الحالي)
-- [x] محرك الخريطة (React Flow)
-- [x] محرر نص غني (TipTap) + صور
-- [x] خرائط متعددة
-- [x] قوالب جاهزة + مخصصة
-- [x] تصدير/استيراد (PNG/PDF/JSON/MD/XMind)
-- [x] بحث + وضع تركيز + عرض تقديمي
-- [x] أيقونات احترافية (Lucide + Emoji)
-- [x] طي الفروع + Auto Layout
-- [x] تراجع/إعادة
-- [x] ثيمات + i18n
-- [x] Mobile UI + APK
-
-### 🔜 v2.1 (قادم)
-- [ ] مزامنة سحابية اختيارية (WebDAV / Dropbox)
-- [ ] مشاركة كرابط (URL encoded)
-- [ ] تعاون فوري (WebRTC)
-- [ ] لغات إضافية (FR, ES, TR)
-- [ ] مظهر PWA (تثبيت من المتصفح)
-
-### 🚀 v3.0 (أفكار)
-- [ ] ذكاء اصطناعي للاقتراحات
-- [ ] Timeline mode
-- [ ] Kanban view
-- [ ] iOS build (Capacitor)
-- [ ] Desktop app (Tauri)
+| الحالة | الميزة |
+|:------:|--------|
+| ✅ | محرك الخريطة (React Flow) |
+| ✅ | محرر نص غني + صور |
+| ✅ | خرائط متعددة |
+| ✅ | قوالب جاهزة + مخصصة |
+| ✅ | تصدير/استيراد متعدد |
+| ✅ | بحث + تركيز + عرض |
+| ✅ | أيقونات احترافية |
+| ✅ | طي الفروع + Auto Layout |
+| ✅ | تراجع/إعادة |
+| ✅ | ثيمات + i18n |
+| ✅ | Mobile UI + APK |
+| 🔜 | مزامنة سحابية (WebDAV) |
+| 🔜 | مشاركة كرابط |
+| 🔜 | لغات إضافية (FR, ES, TR) |
+| 🔜 | PWA كامل |
 
 ---
 
-## 📊 إحصائيات المشروع
+## 📊 إحصائيات
 
-| المقياس | القيمة |
-|---------|--------|
-| **ملفات TypeScript** | ~60 |
-| **أسطر الكود** | ~12,000 |
-| **ملفات CSS** | ~30 |
-| **قوالب جاهزة** | 11 |
-| **أيقونات Lucide** | 90+ |
-| **رموز Emoji** | 140+ |
-| **اللغات** | 2 |
-| **ثيمات** | 3 |
-| **سيرفرات** | 0 |
+<div align="center">
+
+| 📁 ملفات TS | 📏 أسطر | 🎨 CSS | 📋 قوالب | 🎯 ميزات |
+|:-----------:|:-------:|:-----:|:-------:|:------:|
+| **60+** | **12,000+** | **30+** | **11** | **20+** |
+
+</div>
 
 ---
 
@@ -437,27 +528,28 @@ npm run build
 
 هذا المشروع مرخّص تحت **MIT License** — انظر [`LICENSE`](./LICENSE)
 
-**يمكنك:**
-- ✅ الاستخدام التجاري
-- ✅ التعديل
-- ✅ التوزيع
-- ✅ الاستخدام الخاص
-
-**بشرط:**
-- 📋 حفظ حقوق النشر + الترخيص
+```
+✅ استخدام تجاري
+✅ تعديل
+✅ توزيع
+✅ استخدام خاص
+```
 
 ---
 
 ## 🙏 شكر وتقدير
 
-هذا المشروع لم يكن ليُنجز بدون:
+<div align="center">
 
-- 💙 **[React Flow](https://reactflow.dev)** — محرك الخريطة الرائع
-- ✍️ **[TipTap](https://tiptap.dev)** — المحرر القابل للتمديد
-- 🎨 **[Lucide](https://lucide.dev)** — أيقونات متسقة
-- 🌍 **[i18next](https://www.i18next.com)** — دعم RTL سلس
-- 💾 **[Dexie](https://dexie.org)** — IndexedDB بلا ألم
-- 🔤 **[Cairo Font](https://fonts.google.com/specimen/Cairo)** — الخط العربي الأنيق
+**هذا المشروع لم يكن ليُنجز بدون:**
+
+[![React Flow](https://img.shields.io/badge/⚡_React_Flow-FF4154?style=for-the-badge)](https://reactflow.dev)
+[![TipTap](https://img.shields.io/badge/✍️_TipTap-1E1E1E?style=for-the-badge)](https://tiptap.dev)
+[![Lucide](https://img.shields.io/badge/🎨_Lucide-F56565?style=for-the-badge)](https://lucide.dev)
+[![i18next](https://img.shields.io/badge/🌍_i18next-26A69A?style=for-the-badge)](https://www.i18next.com)
+[![Dexie](https://img.shields.io/badge/💾_Dexie-8B5CF6?style=for-the-badge)](https://dexie.org)
+
+</div>
 
 ---
 
@@ -469,9 +561,16 @@ npm run build
 
 [⬆ العودة للأعلى](#-paperbridge) · [📖 دليل المطورين](./DEVELOPER_GUIDE.md) · [🐛 الإبلاغ عن خطأ](../../issues/new)
 
----
+<br/>
+
+<img src="https://github.com/user-attachments/assets/e335999c-f07e-4d0b-a267-02d483358652" alt="Footer" width="100%" />
+
+<br/>
 
 **"خرائطك، بياناتك، جهازك — لا شيء يغادرك."**
 
+<br/>
+
+**⭐ إذا أعجبك المشروع، ضع نجمة!**
+
 </div>
- 
